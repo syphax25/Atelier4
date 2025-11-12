@@ -6,6 +6,9 @@ class Tache {
   }
 }
 void main() {
-  var tache1 = Tache("Test");
-  print("total: ${Tache.nombreTotal}");
+  var tache1 = Tache("dormire");
+  var tache2 = Tache("Étudier Dart");
+  var tache3 = Tache("faire ce que tu veut");
+  
+  print("Nombre total de tâches: ${Tache.nombreTotal}");
 }
