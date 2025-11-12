@@ -7,8 +7,13 @@ class Media {
     print("Ceci est un média générique.");
   }
 }
-
-void main() {
-  var media = Media("Test");
-  media.afficherType();
+class Livre extends Media {
+  final String auteur;
+  
+  Livre(String titre, this.auteur) : super(titre);
+  
+  @override
+  void afficherType() {
+    print("Ceci est un Livre : $titre par $auteur.");
+  }
 }
