@@ -25,11 +25,13 @@ class BaseDeDonnees implements Connectable {
   }
 }
 void main() {
-  var api = ServeurAPI();
-  api.connecter("Admin");
-  api.deconnecter();
+  List<Connectable> services = [];
   
-  var bdd = BaseDeDonnees();
-  bdd.connecter("Admin");
-  bdd.deconnecter();
+  services.add(ServeurAPI());
+  services.add(BaseDeDonnees());
+  
+  for (var service in services) {
+    service.connecter("Admin");
+    service.deconnecter();
+  }
 }
