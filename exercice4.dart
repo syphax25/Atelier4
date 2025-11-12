@@ -17,3 +17,23 @@ class Livre extends Media {
     print("Ceci est un Livre : $titre par $auteur.");
   }
 }
+class Film extends Media {
+  final int dureeMinutes;
+  
+  Film(String titre, this.dureeMinutes) : super(titre);
+  
+  @override
+  void afficherType() {
+    print("Ceci est un Film : $titre ($dureeMinutes minutes).");
+  }
+}
+void main() {
+  var media = Media("Test");
+  media.afficherType();
+  
+  var livre = Livre("2020", "lotfi dbk");
+  livre.afficherType();
+  
+  var film = Film("rack", 150);
+  film.afficherType();
+}
