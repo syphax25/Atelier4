@@ -11,7 +11,12 @@ class Couleur {
 }
 
 void main() {
-  var c = Couleur(255, 0, 0);
-  print("Couleur créée: R=${c.r}, V=${c.g}, B=${c.b}");
+  var rouge = Couleur.rouge();
+  var vert = Couleur.vert();
+  var bleu = Couleur.bleu();
+  
+  rouge.afficherCouleur();
+  vert.afficherCouleur();
+  bleu.afficherCouleur();
 }
 
