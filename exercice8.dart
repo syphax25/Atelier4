@@ -22,12 +22,30 @@ class Livre {
     print("Nombre total de livres: $totalLivres");
   }
 }
- void main() {
+class Roman extends Livre {
+  String genre;
+  
+  Roman(String titre, String auteur, this.genre) : super(titre, auteur);
+  
+  @override
+  void afficherInfos() {
+    print("Titre: $titre, Auteur: $auteur, Genre: $genre");
+  }
+}
+void main() {
   var livre1 = Livre("mkdir", "syphax");
   livre1.pages = 200;
   livre1.afficherInfos();
   print("Pages: ${livre1.pages}");
-  var livre2 = Livre("klamzin", "yanis");
-  livre2.afficherInfos();
+ 
+  var roman1 = Roman("Sherlok Holmes", "Conan Doyle", "Policier");
+  roman1.pages = 350;
+  roman1.afficherInfos();
+  
+  var roman2 = Roman("Le DaVinci", "Dan Brown", "Thriller");
+  roman2.pages = 489;
+  roman2.afficherInfos();
+  print("");
+  
   Livre.afficherTotal();
 }
