@@ -2,8 +2,16 @@ class Couleur {
   final int r, g, b;
   
   Couleur(this.r, this.g, this.b);
-    Couleur.rouge() : r = 255, g = 0, b = 0;
+  Couleur.rouge() : r = 255, g = 0, b = 0;
   Couleur.vert() : r = 0, g = 255, b = 0;
   Couleur.bleu() : r = 0, g = 0, b = 255;
+  void afficherCouleur() {
+    print("(R :$r, V :$g, B :$b)");
+  }
+}
+
+void main() {
+  var c = Couleur(255, 0, 0);
+  print("Couleur créée: R=${c.r}, V=${c.g}, B=${c.b}");
 }
 
