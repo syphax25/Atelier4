@@ -28,12 +28,14 @@ class Film extends Media {
   }
 }
 void main() {
-  var media = Media("Test");
-  media.afficherType();
+  List<Media> catalogue = [];
   
-  var livre = Livre("2020", "lotfi dbk");
-  livre.afficherType();
+  catalogue.add(Livre("2020", "lotfi dbk"));
+  catalogue.add(Film("top", 150));
+  catalogue.add(Livre("Le Prince", "rachid mayla"));
+  catalogue.add(Film("achour10", 60));
   
-  var film = Film("rack", 150);
-  film.afficherType();
+  for (var media in catalogue) {
+    media.afficherType();
+  }
 }
